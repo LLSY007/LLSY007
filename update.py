@@ -1,7 +1,7 @@
 import json, re, urllib.request
 from pathlib import Path
 from datetime import datetime, timedelta, timezone
-repos = {'dsh':'DSH-Plugin-Based-Relay-App-Quota-Reverse-Proxy', 'pet':'deskpet-kit'}
+repos = {'guide':'ai-system-deployment-guide', 'dsh':'DSH-Plugin-Based-Relay-App-Quota-Reverse-Proxy', 'pet':'deskpet-kit'}
 def render(text, fetch):
     for tag, name in repos.items():
         record = fetch(name)
